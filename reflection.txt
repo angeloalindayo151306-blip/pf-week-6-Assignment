@@ -1,0 +1,23 @@
+1️⃣ What does await do? Why do we need it?
+await pauses the execution of an async function until the Promise is resolved or rejected.
+
+We need it so that:
+
+JavaScript waits for the data from the API
+The program does not continue before the data is ready
+Code looks cleaner and easier to read
+Without await, the program would continue running before the data arrives.
+
+2️⃣ What happens if the API is down? How does our code handle that?
+If the API is down:
+
+fetch() throws an error
+The program jumps to the catch block
+The error message is displayed to the user
+The finally block runs and re-enables the button
+This prevents the app from freezing.
+
+3️⃣ What’s the difference between try and catch?
+try contains code that might fail
+catch runs only if an error happens
+finally always runs whether there is an error or not
